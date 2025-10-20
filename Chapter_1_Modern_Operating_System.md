@@ -16,3 +16,11 @@ Proses adalah program yang sedang di eksekusi. Thread adalah unit eksekusi ringa
 Sistem operasi bertanggung jawab untuk membuat, menjadwalkan, dan menghentikan proses.
 ## Section 1.8 : Manajemen Mmemori
 Manajemen memori mencakup alokasi, perlacakan, dan pembebasan memori bagi proses.
+## Section 1.9 : Manajemen File
+Sistem operasi yang menyediakan mekanisme untuk menyimpan, mengakses, dan mengatur file
+# Section 1.10 : Manajemen Perangkat
+Mengatur komunikasi antar perangkat keras dab perangkat lunak melalui driver.
+## Section 1.11 : Keamanan dan Proteksi
+Sistem operasi melindungi data dan sumber daya dari akses tidak sah.
+## Section 1.12 : Kesimpulan 
+Sistem operasi merupakan komponen vital yang mmenjembatani pengguna dengan perangkat keras dan memastikan efesiensi serta keamanan sistem.
